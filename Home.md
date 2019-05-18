@@ -10,7 +10,7 @@ Visuals: map, charts
 **Which data:** 
 California/chicago/NY/Washington (CDC data)
 Weather/
-parking citations
+parking citations (red cars/time of day
 ........
 
 **websites:**
