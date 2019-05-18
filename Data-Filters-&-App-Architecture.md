@@ -6,10 +6,13 @@
 * Parking meter only
 * Recent 1 year
 
-### Architecture:
+### Architecture
 * Download full size data locally
 * Use Pandas to narrow down the data set
 * Summarise data to reduce volume
 * Create SQLite DB from the .csv file
 * Flask App with routes for API calls
 * Use API objects for visualization
+
+### Visuals
+* 
