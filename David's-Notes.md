@@ -1,12 +1,11 @@
-# Data Source
+### Data Source
 * Los Angeles City Citation Data
 [Data](https://www.kaggle.com/cityofLA/los-angeles-parking-citations)
 
-# Data Filters
+### Data Filters
 * Parking meter only
-* 
 
-# Architecture:
+### Architecture:
 * Download full size data locally
 * Use Pandas to narrow down the data set
 * Summarise data to reduce volume
