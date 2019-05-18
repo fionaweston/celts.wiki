@@ -1,5 +1,5 @@
 ### Data Source
-* Los Angeles City Citation Data
+* Los Angeles City Traffic Citation Data
 [Data](https://www.kaggle.com/cityofLA/los-angeles-parking-citations)
 
 ### Data Filters
