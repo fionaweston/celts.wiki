@@ -21,3 +21,5 @@ kaggle
 
 
 Thick 
+Parking Citations for city of LA
+Filter by type/make/color/age/gender/day of week/time of day/ where you can and can't cheat the meter maid/violation desc
