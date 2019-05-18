@@ -4,6 +4,7 @@
 
 ### Data Filters
 * Parking meter only
+* Recent 1 year
 
 ### Architecture:
 * Download full size data locally
