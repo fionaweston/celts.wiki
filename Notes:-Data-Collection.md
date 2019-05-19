@@ -91,6 +91,18 @@ The location appears to be similar; different but that could be data entry issue
 * SL -> 408
 * BL -> 222
 
+## 6 Explorer Agency Data
+PDF contains information on the different agencies.  Potentially subset the data to a single agency.
+
+#### Hollywood
+Create a dataframe of just Hollywood; agency code 4.  Had 28,309 records.
+
+#### Hollywood: Meters
+Found that there were only 78 records that had violation code for expired meter.
+
+
+
+## Ideas
 
 
 
