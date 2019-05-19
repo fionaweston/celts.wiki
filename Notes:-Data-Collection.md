@@ -110,6 +110,9 @@ Prepare the data to have summarized information of the 250 top meters.  The summ
 * Color of cars 
 * Types of cars
 
+#### Top Meters by DOT
+Filter the data by the DOT agencies and then get the top filters for them (same as above). Able to create interesting filter D3 control.  For example, there are 7 DOT agencies; able to create "square" map to allow the user to filter by these agencies.  Don't have to use map control; just use shapes that look like the correct location; like the election 2016 website.
+
 
 
 
