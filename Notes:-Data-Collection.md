@@ -1,6 +1,8 @@
 ## 1 Download Citation Data
 From Kaggle website: https://www.kaggle.com/cityofLA/los-angeles-parking-citations
-Zip file 275 MB
+Zip file 275 MB  
+  
+Metadata on dataset: https://data.lacity.org/A-Well-Run-City/Parking-Citations/wjz9-h9np
 
 ## 2 Unzip data
 Zip file contains three files:  
@@ -55,6 +57,29 @@ Attempt other approaches to get at the meters as meter ID and location do not re
 The 'Violation Description' of "METER EXP." with the 'Violation code' of "88.13B+" appears to be a way to filter the data just for parking meters.
 
 Created dataframe where the 'Violation code' that had 1,620,587 records.
+
+#### Summary of Meter ID with subset of violation code
+Appears that using the violation code provides a method to filter for meters. 
+* WP8204 -> 2686
+* V27610 -> 2296
+* WP8202 -> 1689
+* V6125 -> 1688
+* V6128 -> 1648
+
+#### Unique values on location
+The location appears to be similar; different but that could be data entry issues; unique values for meter "WP8204":
+* 20 WASHINGTON BLVD E -> 2578
+* 16 WASHINGTON BLVD E -> 96
+* 22 WASHINGTON BLVD E -> 57
+* 14 WASHINGTON BLVD E -> 34
+* 15 WASHINGTON BLVD E -> 1
+* 18 WASHINGTON BLVD E -> 1
+* 23 WASHINGTON BLVD E -> 1
+
+
+
+
+
 
 
 
