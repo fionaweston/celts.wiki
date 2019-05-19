@@ -17,7 +17,7 @@ Columns: 19
 
 'Ticket number', 'Issue Date', 'Issue time', 'Meter Id', 'Marked Time', 'RP State Plate',  'Plate Expiry Date',  'VIN',  'Make',  'Body Style',  'Color',  'Location',  'Route',  'Agency',  'Violation code',  'Violation', 'Description', 'Fine amount', 'Latitude', 'Longitude'
 
-#### Meter - Count
+## 4 Explorer: Meter
 Idea to just create dashboard of the meters.  There are 38,003 unique meter ids within dataset.
 
 #### Meter - Top 1,000
@@ -32,6 +32,31 @@ B Got the count of the unique values based on the "Location".
 * 7000 HAWTHORN AVE -> 3956
 * 1665 SYCAMORE AVE N -> 2338
 * 1600 ORANGE DR N -> 2109
+
+#### Meter: Violation Type
+With the subset of the data, checked the violation type with the following results:
+* PREFERENTIAL PARKING -> 49379
+* PREF PARKING -> 195
+* OVNIGHT PRK W/OUT PE -> 83
+* OVERNIGHT PARKING -> 2
+* 5204 -> 1                      1
+  
+Article on Preferential Parking: https://www.kcet.org/agenda/whats-the-story-behind-las-preferential-parking-districts
+
+_Conclusion_  
+Does not appear that the "Meter ID" can be used to determine that a meter was there. The "Marked Time" looks to be NULL and the violation type is "Preferential parking" which is parking permits for residents.   
+  
+Have to determine a different method to get records just for meters.
+
+## 5 Explorer: Get Valid Meters 
+Attempt other approaches to get at the meters as meter ID and location do not return meters.
+
+#### Meter: Violation Code
+The 'Violation Description' of "METER EXP." with the 'Violation code' of "88.13B+" appears to be a way to filter the data just for parking meters.
+
+Created dataframe where the 'Violation code' that had 1,620,587 records.
+
+
 
 
 
