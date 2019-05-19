@@ -76,6 +76,22 @@ The location appears to be similar; different but that could be data entry issue
 * 18 WASHINGTON BLVD E -> 1
 * 23 WASHINGTON BLVD E -> 1
 
+#### Summaries other columns for individual meter (top 5)
+"Make"
+* TOYT -> 386
+* FORD -> 296
+* CHEV -> 244
+* NISS -> 230
+* HOND ->180
+
+"Color"
+* BK -> 671
+* WT -> 550
+* GY -> 528
+* SL -> 408
+* BL -> 222
+
+
 
 
 
