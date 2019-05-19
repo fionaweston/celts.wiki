@@ -103,7 +103,12 @@ Found that there were only 78 records that had violation code for expired meter.
 
 
 ## Ideas
-
+#### Top Meters
+Prepare the data to have summarized information of the 250 top meters.  The summarized information for the charts could include:
+* Day of week (calculate from date column)
+* Time of day 
+* Color of cars 
+* Types of cars
 
 
 
