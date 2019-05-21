@@ -12,4 +12,7 @@ https://interworks.com/blog/modonnell/2016/03/18/dont-get-ticketed-nyc-parking-v
 4 Stacked bar chart
 https://keen.github.io/dashboards/examples/sfmta-parking/
 
+5 Stacked bar chart & Pie
+https://spdblotter.seattle.gov/wp-content/uploads/2018/01/2017b.jpg
+
 
