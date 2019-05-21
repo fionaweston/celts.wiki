@@ -1,8 +1,15 @@
-1. Brief Articulation of chosen topic and rationale:
-
+1. A brief articulation of your chosen topic and rationale
 Proposal is to use ticket data from Parking Meters in the LA area.
 
-2 Link to Data
+
+2. link to your data set(s) and a screenshot of the metadata if it exists.
+
+	
+3 or 4 screenshots of relevant, “inspiring” visualizations that frame your creative fodder	
+A sketch of the final design 	
+A link to the primary GitHub repository you’ll be housing your work in
+
+
 
 
 Outlined below are the different potential charts to use.
