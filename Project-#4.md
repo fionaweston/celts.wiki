@@ -29,8 +29,11 @@ Metadata on dataset: https://data.lacity.org/A-Well-Run-City/Parking-Citations/w
 4. Days of week are inspirationally laid out
 ![test](https://github.com/fionaweston/celts/blob/master/Workspace_Scott/Images/DayOfWeek_DC.png)
 
-4.	
-A sketch of the final design 	
+	
+# A sketch of the final design 
+Oulined below is the proposed layout of the Executive Dashboard.
+![test](https://github.com/fionaweston/celts/blob/master/Workspace_Scott/Images/DashboardLayout_v1.png)
+	
 A link to the primary GitHub repository you’ll be housing your work in
 
 
