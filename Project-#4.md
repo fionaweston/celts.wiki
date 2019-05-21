@@ -10,8 +10,8 @@ Metadata on dataset: https://data.lacity.org/A-Well-Run-City/Parking-Citations/w
 3. 3 or 4 screenshots of relevant, “inspiring” visualizations that frame your creative fodder
 ![test](https://github.com/fionaweston/celts/blob/master/Workspace_Scott/Images/crime_dashboard_-_Google_Search.png)
 ![test](https://github.com/fionaweston/celts/blob/master/Workspace_Scott/Images/US_Electoral_Map_Sized_by_Electoral_Votes_-_bl_ocks_org.png)
-![test](
-![
+![test](https://spdblotter.seattle.gov/wp-content/uploads/2018/01/2017b.jpg)
+![test](https://github.com/fionaweston/celts/blob/master/Workspace_Scott/Images/DayOfWeek_DC.png)
 
 	
 A sketch of the final design 	
