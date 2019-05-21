@@ -10,7 +10,7 @@ Metadata on dataset: https://data.lacity.org/A-Well-Run-City/Parking-Citations/w
 3. 3 or 4 screenshots of relevant, “inspiring” visualizations that frame your creative fodder
 ![test](https://github.com/fionaweston/celts/blob/master/Workspace_Scott/Images/crime_dashboard_-_Google_Search.png)
 ![test](https://github.com/fionaweston/celts/blob/master/Workspace_Scott/Images/US_Electoral_Map_Sized_by_Electoral_Votes_-_bl_ocks_org.png)
-![
+![test](
 ![
 
 	
