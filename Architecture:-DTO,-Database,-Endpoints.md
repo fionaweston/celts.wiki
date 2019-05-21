@@ -51,4 +51,13 @@ Accepts : meterID (string) unique identifier for the meter to get data for
 Returns : list - MeterDetails . 
 
 # Database Schema
- 
+
+
+#### Agency
+* Name (string)
+* AgencyID (int)
+
+#### AgencySummary
+* AgencyID_FK (int)
+* Count (int)
+* Year (int)
