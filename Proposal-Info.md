@@ -15,4 +15,9 @@ https://keen.github.io/dashboards/examples/sfmta-parking/
 5 Stacked bar chart & Pie
 https://spdblotter.seattle.gov/wp-content/uploads/2018/01/2017b.jpg
 
+6 London Crime Stats
+https://console.cloud.google.com/marketplace/details/greater-london-authority/london-crime?pli=1
+Able to filter at top with year and spatial location.
+
+
 
