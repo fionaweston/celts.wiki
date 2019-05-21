@@ -1,11 +1,19 @@
-1. A brief articulation of your chosen topic and rationale
+**1. A brief articulation of your chosen topic and rationale****
 Proposal is to use ticket data from Parking Meters in the LA area.
 
 
-2. link to your data set(s) and a screenshot of the metadata if it exists.
+2.** link to your data set(s) and a screenshot of the metadata if it exists.From Kaggle website: **https://www.kaggle.com/cityofLA/los-angeles-parking-citations Zip file 275 MB
+
+Metadata on dataset: https://data.lacity.org/A-Well-Run-City/Parking-Citations/wjz9-h9np
 
 	
-3 or 4 screenshots of relevant, “inspiring” visualizations that frame your creative fodder	
+3. 3 or 4 screenshots of relevant, “inspiring” visualizations that frame your creative fodder
+![test](https://github.com/fionaweston/celts/blob/master/Workspace_Scott/Images/crime_dashboard_-_Google_Search.png)
+![
+![
+![
+
+	
 A sketch of the final design 	
 A link to the primary GitHub repository you’ll be housing your work in
 
