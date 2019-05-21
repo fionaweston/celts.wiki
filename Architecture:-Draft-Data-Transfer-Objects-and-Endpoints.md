@@ -50,10 +50,10 @@ MeterInfo
      - VehicleMake (string)
      - Count (int)
  
-## Draft 3: Data Required for Dashboard -> Multiple Calls
+## Draft 3: Data Required for Dashboard -> Multiple Calls 
 Break out the data for when user selects agency and then for meters.
 
-Rest -> getAgencies()
+Rest -> getAgencies()  
 Agencies (list) list of all of the agencies; used to power the agency filter
  - Name (string) display name of the agency
  - ID (string) unique identifier of the agency
@@ -61,7 +61,7 @@ Agencies (list) list of all of the agencies; used to power the agency filter
    - Count (int) total number of parking citations for the year
    - Year (int) year that the total citations is for
 
-Rest -> getAgencyDetails(agencyID, year)
+Rest -> getAgencyDetails(agencyID, year)  
 AgencyDetails: details for the selected agency
  - ID (string) unique identifier for the agency the details are for
  - Year (int) year for which the agency details are for
@@ -78,7 +78,7 @@ AgencyDetails: details for the selected agency
    - Latitude (number)
    - Longitude (number)
  
-Rest -> getMeterDetails(meterID, year)
+Rest -> getMeterDetails(meterID, year)  
 MeterDetails
  - ID (string) unique identifier for the meter
  - Year (int) year for which the details are valid for
