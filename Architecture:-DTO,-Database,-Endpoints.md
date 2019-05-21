@@ -34,7 +34,7 @@ Information on an individual meter.
 
 # Rest Endpoint
 #### getAgencies
-Returns all of the agencies 
+Returns all of the agencies  
 Accepts : nothing  
 Returns : List - Agency 
 
