@@ -76,3 +76,14 @@ Returns : list - MeterDetails .
 * Year (int)
 * Time (int) Time of day, valid range between 0 and 23.  Where 0 is 12:00 AM to 12:59 AM.
 * Count (int) number of records for that time range
+
+#### AgencyTopMeters
+* AgencyTopMeters_PK (int, primary key)
+* AgencyID_FK (int)
+* MeterID (string)
+* Year (int)
+* Location (string)
+* Latitude (float)
+* Longitude (float)
+* Count (int)
+
