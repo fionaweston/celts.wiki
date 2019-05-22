@@ -58,6 +58,21 @@ Returns : list - MeterDetails .
 * AgencyID (int)
 
 #### AgencySummary
+* AgencySummary_PK (int, primary key)
 * AgencyID_FK (int)
 * Count (int)
 * Year (int)
+
+#### AgencyDayOfWeekSummary
+* AgencyDayOfWeekSummary_PK (int, primary key)
+* AgencyID_FK (int)
+* Year (int)
+* Dow (int) Day of week; 0 Monday, 1 Tuesday, 2 Wednesday, 3 Thursday, 4 Friday, 5 Saturday, 6 Sunday
+* Count (int) number of records found for that day
+
+#### AgencyTimeOfDaySummary
+* AgencyTimeOfDaySummary_PK (int, primary key)
+* AgencyID_FK (int)
+* Year (int)
+* Time (int) Time of day, valid range between 0 and 23.  Where 0 is 12:00 AM to 12:59 AM.
+* Count (int) number of records for that time range
