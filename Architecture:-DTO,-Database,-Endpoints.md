@@ -12,13 +12,13 @@ Details for an individual agency for a specific year.
 * id (string) unique identifier for the agency the details are for
 * year (int) year for which the agency details are for
 * summarydayofweek (List)
-  * day (string)
+  * day (string) Day of week; 0 Monday, 1 Tuesday, 2 Wednesday, 3 Thursday, 4 Friday, 5 Saturday, 6 Sunday
   * count (int)
 * summaryhour (List)
   * hour (string)
   * count (int)
 * meters (list)
-  * address (string)
+  * location (string)
   * id (string)
   * count (int)
   * latitude (number)
