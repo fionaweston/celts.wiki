@@ -1,36 +1,36 @@
 # DTO
 #### Agency
 Metadata on individual agency that to be used with the agency/year filter.
-* Name (string) display name of the agency
-* ID (string) unique identifier of the agency
-* SummaryCount (list)
-  * Count (int) total number of parking citations for the year
-  * Year (int) year that the total citations is for
+* name (string) display name of the agency
+* id (string) unique identifier of the agency
+* summarycount (list)
+  * count (int) total number of parking citations for the year
+  * year (int) year that the total citations is for
 
 #### AgencyDetails
 Details for an individual agency for a specific year.
-* ID (string) unique identifier for the agency the details are for
-* Year (int) year for which the agency details are for
-* SummaryDayOfWeek (List)
-  * Day (string)
-  * Count (int)
-* SummaryHour (List)
-  * Hour (string)
-  * Count (int)
-* Meters (list)
-  * Address (string)
-  * ID (string)
-  * Count (int)
-  * Latitude (number)
-  * Longitude (number)
+* id (string) unique identifier for the agency the details are for
+* year (int) year for which the agency details are for
+* summarydayofweek (List)
+  * day (string)
+  * count (int)
+* summaryhour (List)
+  * hour (string)
+  * count (int)
+* meters (list)
+  * address (string)
+  * id (string)
+  * count (int)
+  * latitude (number)
+  * longitude (number)
 
 #### MeterDetails
 Information on an individual meter.
-* ID (string) unique identifier for the meter
-* Year (int) year for which the details are valid for
-* SummaryMake(list)
-  * VehicleMake (string)
-  * Count (int)
+* id (string) unique identifier for the meter
+* year (int) year for which the details are valid for
+* summarymake(list)
+  * vehiclemake (string)
+  * count (int)
 
 # Rest Endpoint
 #### getAgencies
