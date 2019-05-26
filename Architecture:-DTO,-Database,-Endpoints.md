@@ -90,9 +90,9 @@ Returns : list - MeterDetails .
 #### MeterDetails
 * MeterDetails_PK (int, primary key)
 * AgencyID_FK (int)
-* id (string) unique identifier for the meter
-* year (int) year for which the details are valid for
-* summarymake(list)
-* vehiclemake (string)
-* count (int)
+* MeterID (string) unique identifier for the meter
+* Year (int) year for which the details are valid for
+* SummaryMake(list)
+* VehicleMake (string)
+* Count (int)
 
