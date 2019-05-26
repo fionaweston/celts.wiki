@@ -83,8 +83,8 @@ Returns : list - MeterDetails .
 * MeterID (string)
 * Year (int)
 * Location (string)
-* Latitude (float)
-* Longitude (float)
+* Latitude (float) y
+* Longitude (float) x
 * Count (int)
 
 #### MeterDetails
