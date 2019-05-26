@@ -92,7 +92,6 @@ Returns : list - MeterDetails .
 * AgencyID_FK (int)
 * MeterID (string) unique identifier for the meter
 * Year (int) year for which the details are valid for
-* SummaryMake(list)
 * VehicleMake (string)
 * Count (int)
 
