@@ -87,3 +87,12 @@ Returns : list - MeterDetails .
 * Longitude (float)
 * Count (int)
 
+#### MeterDetails
+* MeterDetails_PK (int, primary key)
+* AgencyID_FK (int)
+* id (string) unique identifier for the meter
+* year (int) year for which the details are valid for
+* summarymake(list)
+* vehiclemake (string)
+* count (int)
+
